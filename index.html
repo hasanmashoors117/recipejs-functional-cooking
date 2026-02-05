@@ -14,9 +14,29 @@
   </header>
 
   <main>
+
+    <section class="controls">
+
+      <div class="filters">
+        <button class="btn filter-btn active" data-filter="all">All Recipes</button>
+        <button class="btn filter-btn" data-filter="easy">Easy</button>
+        <button class="btn filter-btn" data-filter="medium">Medium</button>
+        <button class="btn filter-btn" data-filter="hard">Hard</button>
+        <button class="btn filter-btn" data-filter="quick">Quick (&lt;30 min)</button>
+      </div>
+
+      <div class="sorts">
+        <button class="btn sort-btn active" data-sort="none">Default</button>
+        <button class="btn sort-btn" data-sort="name">Name (A–Z)</button>
+        <button class="btn sort-btn" data-sort="time">Time (Fastest)</button>
+      </div>
+
+    </section>
+
     <div id="recipe-container">
       <!-- Recipe cards will be rendered here by JavaScript -->
     </div>
+
   </main>
 
   <script src="script.js"></script>
